@@ -1,0 +1,10 @@
+# Animal Vision Simulator - Requirements
+
+# Core dependencies
+PyQt6>=6.10.0
+Pillow>=11.0.0
+numpy>=1.26.0
+opencv-python>=4.8.0
+
+# Already installed in main project (optional here)
+# torch>=2.0.0
